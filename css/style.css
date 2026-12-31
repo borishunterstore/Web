@@ -1,12 +1,14 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
+
 :root {
-    --primary: #5865F2;
-    --secondary: #57F287;
-    --dark: #1e1f29;
-    --darker: #14151a;
-    --card: #2a2b36;
+    --primary: #77C9F2;
+    --secondary: #63C49D;
+    --dark: #101B2C;
+    --darker: #0A1422;
+    --card: #17263A;
     --text: #ffffff;
-    --text-secondary: #b9bbbe;
-    --border: #40444b;
+    --text-secondary: #B6C4D5;
+    --border: #304358;
 }
 
 * {
@@ -44,7 +46,10 @@ body {
 
 .nav-logo {
     display: flex;
-    background-image: "image/logo.png";
+    background-image: url("image/logo.png");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: contain;
     align-items: center;
     gap: 10px;
     font-size: 1.5rem;
@@ -92,7 +97,7 @@ body {
 }
 
 .btn-discord:hover {
-    background-color: #4752c4;
+    background-color: #398BBE;
 }
 
 .mobile-menu-btn {
@@ -154,7 +159,7 @@ body {
 }
 
 .btn-primary:hover {
-    background-color: #4752c4;
+    background-color: #398BBE;
     transform: translateY(-2px);
 }
 
@@ -314,7 +319,7 @@ section {
 }
 
 .btn-buy:hover {
-    background-color: #4752c4;
+    background-color: #398BBE;
 }
 
 .btn-view-all {
@@ -479,13 +484,13 @@ section {
 /* Добавьте в ваш style.css */
 .user-menu a:hover,
 .user-menu button:hover {
-    background: #40444b !important;
+    background: #304358 !important;
 }
 
 .user-menu hr {
     border: none;
     height: 1px;
-    background: #40444b;
+    background: #304358;
     margin: 0.5rem 0;
 }
 
@@ -522,24 +527,25 @@ section {
     width: 14px;
     height: 14px;
     object-fit: contain;
+    display: block;
 }
 
 .badge-verified {
-    background: linear-gradient(135deg, #5865F2, #4752c4);
+    background: linear-gradient(135deg, #77C9F2, #398BBE);
     color: white;
-    border: 1px solid #4752c4;
+    border: 1px solid #398BBE;
 }
 
 .badge-partner {
     background: linear-gradient(135deg, #FEE75C, #e6d048);
-    color: #1e1f29;
+    color: #101B2C;
     border: 1px solid #e6d048;
 }
 
 .badge-buyer {
-    background: linear-gradient(135deg, #57F287, #4ad477);
-    color: #1e1f29;
-    border: 1px solid #4ad477;
+    background: linear-gradient(135deg, #63C49D, #42A982);
+    color: #101B2C;
+    border: 1px solid #42A982;
 }
 
 /* Бейджи в меню пользователя */
@@ -570,8 +576,8 @@ section {
     width: 20px;
     height: 20px;
     border-radius: 50%;
-    background: #2a2b36;
-    border: 2px solid #5865F2;
+    background: #17263A;
+    border: 2px solid #77C9F2;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -581,6 +587,8 @@ section {
 .avatar-badge img {
     width: 12px;
     height: 12px;
+    object-fit: contain;
+    display: block;
 }
 
 /* Эффекты при наведении на бейджи */
@@ -600,19 +608,19 @@ section {
     bottom: 100%;
     left: 50%;
     transform: translateX(-50%);
-    background: #1e1f29;
+    background: #101B2C;
     color: white;
     padding: 8px 12px;
     border-radius: 6px;
     font-size: 0.8rem;
     white-space: nowrap;
     z-index: 1000;
-    border: 1px solid #40444b;
+    border: 1px solid #304358;
     box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 
 .promocode-section {
-    background: #2a2b36;
+    background: #17263A;
     padding: 1.5rem;
     border-radius: 12px;
     margin: 2rem 0;
@@ -648,11 +656,11 @@ section {
 #activePromosWrapper {
     margin-top: 20px;
     padding-top: 20px;
-    border-top: 1px dashed #40444b;
+    border-top: 1px dashed #304358;
 }
 
 .promo-title {
-    color: #57F287;
+    color: #63C49D;
     font-size: 0.75rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -668,8 +676,8 @@ section {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: rgba(88, 101, 242, 0.1);
-    border: 1px solid rgba(88, 101, 242, 0.3);
+    background: rgba(119, 201, 242, 0.1);
+    border: 1px solid rgba(119, 201, 242, 0.3);
     padding: 10px 15px;
     border-radius: 10px;
     margin-bottom: 8px;
@@ -677,7 +685,7 @@ section {
 }
 
 .active-promo-item:hover {
-    background: rgba(88, 101, 242, 0.2);
+    background: rgba(119, 201, 242, 0.2);
     transform: translateX(5px);
 }
 
@@ -693,7 +701,7 @@ section {
 }
 
 .promo-value {
-    color: #57F287;
+    color: #63C49D;
     font-size: 0.85rem;
 }
 
@@ -725,11 +733,11 @@ section {
 
 /* Стили для секции промокодов в магазине */
 #shopPromocodeSection {
-    background: #2f3136;
+    background: #17263A;
     padding: 20px;
     border-radius: 12px;
     margin-bottom: 30px;
-    border: 1px solid #40444b;
+    border: 1px solid #304358;
 }
 
 .promo-input-group {
@@ -740,8 +748,8 @@ section {
 
 .promo-input-group input {
     flex: 1;
-    background: #202225;
-    border: 1px solid #202225;
+    background: #101B2C;
+    border: 1px solid #101B2C;
     padding: 12px 16px;
     border-radius: 8px;
     color: white;
@@ -750,11 +758,11 @@ section {
 
 .promo-input-group input:focus {
     outline: none;
-    border-color: #5865f2;
+    border-color: #77C9F2;
 }
 
 .shop-promo-btn {
-    background: #5865f2;
+    background: #77C9F2;
     color: white;
     border: none;
     padding: 0 20px;
@@ -765,20 +773,20 @@ section {
 }
 
 .shop-promo-btn:hover {
-    background: #4752c4;
+    background: #398BBE;
 }
 
 /* Эффект старой цены */
 .old-price {
     text-decoration: line-through;
-    color: #b9bbbe;
+    color: #B6C4D5;
     font-size: 0.9rem;
     margin-right: 8px;
 }
 
 .discount-badge {
-    background: #57F287;
-    color: #1e1f29;
+    background: #63C49D;
+    color: #101B2C;
     padding: 2px 6px;
     border-radius: 4px;
     font-size: 0.75rem;
@@ -788,12 +796,12 @@ section {
 
 
 :root {
-    --bg-dark: #2f3136;
-    --bg-light: #36393f;
-    --accent: #5865f2;
-    --text-main: #dcddde;
-    --text-muted: #b9bbbe;
-    --online: #3ba55c;
+    --bg-dark: #17263A;
+    --bg-light: #1B2B40;
+    --accent: #77C9F2;
+    --text-main: #DCE7F3;
+    --text-muted: #B6C4D5;
+    --online: #63C49D;
     --danger: #ed4245;
 }
 
@@ -810,7 +818,7 @@ section {
 
 /* Список пользователей */
 .chat-users {
-    background: #2b2d31;
+    background: #1A2A3E;
     border-right: 1px solid rgba(0,0,0,0.2);
     display: flex;
     flex-direction: column;
@@ -830,10 +838,10 @@ section {
 }
 
 .chat-user:hover { background: rgba(255,255,255,0.05); }
-.chat-user.active { background: rgba(88, 101, 242, 0.1); border-left-color: var(--accent); }
+.chat-user.active { background: rgba(119, 201, 242, 0.1); border-left-color: var(--accent); }
 
 .chat-user-avatar { position: relative; margin-right: 12px; }
-.chat-user-avatar img { width: 40px; height: 40px; border-radius: 50%; background: #444; }
+.chat-user-avatar img { display: block; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; background: #304358; }
 .chat-user-online { 
     position: absolute; bottom: 0; right: 0; 
     width: 12px; height: 12px; background: var(--online); 
@@ -863,7 +871,7 @@ section {
     margin-left: 5px;
     text-transform: uppercase;
 }
-.badge-verified { background: #5865f2; color: white; }
+.badge-verified { background: #77C9F2; color: white; }
 .badge-partner { background: #eb459e; color: white; }
 
 /* Сообщения */
@@ -877,7 +885,7 @@ section {
 }
 
 .message-item { max-width: 70%; padding: 10px 15px; border-radius: 15px; position: relative; }
-.message-item.user { align-self: flex-start; background: #40444b; color: var(--text-main); border-bottom-left-radius: 2px; }
+.message-item.user { align-self: flex-start; background: #304358; color: var(--text-main); border-bottom-left-radius: 2px; }
 .message-item.admin { align-self: flex-end; background: var(--accent); color: white; border-bottom-right-radius: 2px; }
 
 .message-time { font-size: 0.7rem; opacity: 0.6; margin-top: 5px; text-align: right; }
@@ -893,7 +901,7 @@ section {
 
 .chat-input-area textarea {
     flex: 1;
-    background: #40444b;
+    background: #304358;
     border: none;
     border-radius: 8px;
     color: white;
@@ -903,7 +911,7 @@ section {
 }
 
 .profile-section {
-    background: #2a2b36;
+    background: #17263A;
     border-radius: 16px;
     padding: 2rem;
     margin-top: 2rem;
@@ -924,3 +932,20 @@ section {
     border-radius: 12px;
     overflow: hidden;
 }
+
+/* Общая страховка для изображений и иконок в старом наборе компонентов */
+img, picture, video, canvas, svg { max-width: 100%; }
+img { vertical-align: middle; }
+i, .fa, .fas, .far, .fab, .fal, .fad, .fa-solid, .fa-regular, .fa-brands,
+[class^="fa-"], [class*=" fa-"], .material-icons, .icon {
+    font-style: normal;
+    line-height: 1;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+i[class*="fa-"], [class^="fa-"], [class*=" fa-"], .material-icons, .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+svg { vertical-align: middle; }

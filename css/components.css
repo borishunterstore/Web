@@ -39,7 +39,7 @@
 }
 
 .verification-instruction {
-    background-color: rgba(88, 101, 242, 0.1);
+    background-color: rgba(119, 201, 242, 0.1);
     border-left: 4px solid var(--primary);
     padding: 1rem;
     margin-bottom: 2rem;
@@ -77,21 +77,21 @@
 }
 
 .error-message {
-    background-color: rgba(237, 66, 69, 0.1);
-    color: #ED4245;
+    background-color: rgba(211, 59, 59, 0.1);
+    color: var(--danger, #D33B3B);
     padding: 1rem;
     border-radius: 8px;
     margin-bottom: 1rem;
-    border: 1px solid rgba(237, 66, 69, 0.3);
+    border: 1px solid rgba(211, 59, 59, 0.3);
 }
 
 .success-message {
-    background-color: rgba(87, 242, 135, 0.1);
-    color: #57F287;
+    background-color: rgba(99, 196, 157, 0.1);
+    color: var(--secondary);
     padding: 1rem;
     border-radius: 8px;
     margin-bottom: 1rem;
-    border: 1px solid rgba(87, 242, 135, 0.3);
+    border: 1px solid rgba(99, 196, 157, 0.3);
 }
 
 .shop-container {
@@ -296,4 +296,20 @@
 .success-message-box p {
     color: var(--text-secondary);
     margin-bottom: 2rem;
+}
+
+/* Совместимость изображений и иконок в компонентном наборе */
+img, picture, video, canvas, svg { max-width: 100%; }
+img { vertical-align: middle; }
+i, .fa, .fas, .far, .fab, .fal, .fad, .fa-solid, .fa-regular, .fa-brands,
+[class^="fa-"], [class*=" fa-"], .material-icons, .icon {
+    font-style: normal;
+    line-height: 1;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+i[class*="fa-"], [class^="fa-"], [class*=" fa-"], .material-icons, .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }

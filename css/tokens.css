@@ -1,76 +1,101 @@
+/* Единая зимняя палитра для всех страниц */
 :root {
-  /* Осенняя палитра (Золото, Медь, Багрянец) */
-  --accent-400: #F2AE42;
-  --accent-500: #E59425;
-  --accent-600: #C2751B;
-  --ghost-400:  #A3C954;
-  --ghost-500:  #7DA637;
-  --danger-400: #E55B5B;
-  --danger-500: #D33B3B;
-  --warn-400:   #E5B85B;
-  --warn-500:   #D39E3B;
-  --info-400:   #5B92E5;
-  --info-500:   #3B73D3;
+    /* Ледяной голубой, серебро и мягкий хвойный оттенок */
+    --accent-400: #BFEAFF;
+    --accent-500: #77C9F2;
+    --accent-600: #398BBE;
+    --ghost-400: #A8E8D0;
+    --ghost-500: #63C49D;
+    --danger-400: #E55B5B;
+    --danger-500: #D33B3B;
+    --warn-400: #E5C982;
+    --warn-500: #D8B66B;
+    --info-400: #9BCDF8;
+    --info-500: #5AA6DB;
 
-  /* Нейтральные (с легким теплым подтоном) */
-  --n-0:   #FFFFFF;
-  --n-50:  #FCFCFC;
-  --n-100: #F5F5F5;
-  --n-200: #EBEBEB;
-  --n-300: #D6D6D6;
-  --n-400: #A3A3A3;
-  --n-500: #737373;
-  --n-600: #525252;
-  --n-700: #404040;
-  --n-800: #262626;
-  --n-850: #1C1C1C;
-  --n-900: #121212;
-  --n-950: #0A0A0A;
+    /* Нейтральная шкала с холодным синим подтоном */
+    --n-0: #FFFFFF;
+    --n-50: #F7FAFF;
+    --n-100: #EEF3F9;
+    --n-200: #DCE5EF;
+    --n-300: #C0CCDA;
+    --n-400: #A9B7C7;
+    --n-500: #7D8B9E;
+    --n-600: #5D6C81;
+    --n-700: #405168;
+    --n-800: #223349;
+    --n-850: #18283B;
+    --n-900: #111E30;
+    --n-950: #091321;
 
-  --bg:          var(--n-950);
-  --bg-surface:  var(--n-900);
-  --bg-elevated: var(--n-850);
-  --bg-card:     var(--n-900);
-  --bg-hover:    rgba(229, 148, 37, 0.05);
+    --bg: #091321;
+    --bg-surface: #111E30;
+    --bg-elevated: #18283B;
+    --bg-card: #122136;
+    --bg-hover: rgba(119, 201, 242, 0.07);
 
-  --text:       var(--n-50);
-  --text-muted: var(--n-400);
-  --text-dim:   var(--n-500);
+    --text: #F7FAFF;
+    --text-muted: #A9B7C7;
+    --text-dim: #7D8B9E;
 
-  --border:      rgba(255,255,255,0.06);
-  --border-hi:   rgba(229, 148, 37, 0.2);
+    --border: rgba(220, 237, 255, 0.085);
+    --border-hi: rgba(119, 201, 242, 0.28);
 
-  --primary:         var(--accent-500);
-  --primary-dark:    var(--accent-600);
-  --primary-light:   var(--accent-400);
-  --secondary:       var(--ghost-500);
-  --accent:          var(--accent-500);
-  --success:         var(--ghost-500);
-  --warning:         var(--warn-500);
-  --error:           var(--danger-500);
+    --primary: var(--accent-500);
+    --primary-dark: var(--accent-600);
+    --primary-light: var(--accent-400);
+    --secondary: var(--ghost-500);
+    --accent: var(--accent-500);
+    --success: var(--ghost-500);
+    --warning: var(--warn-500);
+    --error: var(--danger-500);
 
-  /* Алиасы для страниц */
-  --shop-accent:     var(--accent-500);
-  --profile-accent:  var(--accent-500);
-  --faq-accent:      var(--accent-500);
-  --news-accent:     var(--accent-500);
-  --legal-accent:    var(--accent-500);
-  --auth-accent:     var(--accent-500);
+    /* Совместимость с компонентами отдельных страниц */
+    --shop-accent: var(--accent-500);
+    --profile-accent: var(--accent-500);
+    --faq-accent: var(--accent-500);
+    --news-accent: var(--accent-500);
+    --legal-accent: var(--accent-500);
+    --auth-accent: var(--accent-500);
 
-  --font-sans: 'Inter', -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Clash Display', var(--font-sans);
-  
-  --fs-xs: 0.75rem; --fs-sm: 0.875rem; --fs-md: 1rem; --fs-lg: 1.125rem; --fs-xl: 1.25rem; --fs-2xl: 1.5rem; --fs-3xl: 1.875rem;
+    --font-sans: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+    --font-display: 'Clash Display', var(--font-sans);
 
-  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
-  --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 20px; --r-2xl: 28px; --r-full: 999px;
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.25rem;
+    --fs-2xl: 1.5rem;
+    --fs-3xl: 1.875rem;
 
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.4);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.5);
-  --shadow-lg: 0 12px 32px rgba(0,0,0,0.6);
-  --shadow-glow: 0 0 40px rgba(229, 148, 37, 0.15);
+    --s-1: 4px;
+    --s-2: 8px;
+    --s-3: 12px;
+    --s-4: 16px;
+    --s-5: 24px;
+    --s-6: 32px;
+    --s-7: 48px;
+    --s-8: 64px;
 
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --dur-fast: 150ms; --dur: 250ms; --dur-slow: 400ms;
-  --z-nav: 100; --z-modal: 1000; --z-toast: 1100;
+    --r-sm: 6px;
+    --r-md: 10px;
+    --r-lg: 14px;
+    --r-xl: 20px;
+    --r-2xl: 28px;
+    --r-full: 999px;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.42);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.48);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.58);
+    --shadow-glow: 0 0 40px rgba(119, 201, 242, 0.16);
+
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-fast: 150ms;
+    --dur: 250ms;
+    --dur-slow: 400ms;
+
+    --z-nav: 100;
+    --z-modal: 1000;
+    --z-toast: 1100;
 }
