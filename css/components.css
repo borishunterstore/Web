@@ -232,36 +232,7 @@
     line-height: 1.8;
 }
 
-.faq-container {
-    padding: 120px 2rem 60px;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.faq-item {
-    background: var(--card);
-    border-radius: 12px;
-    padding: 1.5rem;
-    margin-bottom: 1rem;
-    cursor: pointer;
-}
-
-.faq-question {
-    font-weight: 600;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.faq-answer {
-    margin-top: 1rem;
-    color: var(--text-secondary);
-    display: none;
-}
-
-.faq-item.active .faq-answer {
-    display: block;
-}
+/* Специализированные стили FAQ вынесены в отдельный faq.css. */
 
 .success-container {
     min-height: 100vh;
