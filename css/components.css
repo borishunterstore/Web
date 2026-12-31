@@ -94,38 +94,7 @@
     border: 1px solid rgba(99, 196, 157, 0.3);
 }
 
-.shop-container {
-    padding: 120px 2rem 60px;
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-.categories {
-    display: flex;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    flex-wrap: wrap;
-}
-
-.category-btn {
-    padding: 0.5rem 1.5rem;
-    background: var(--card);
-    border: none;
-    border-radius: 20px;
-    color: var(--text-secondary);
-    cursor: pointer;
-    transition: all 0.3s;
-}
-
-.category-btn.active {
-    background: var(--primary);
-    color: white;
-}
-
-.category-btn:hover {
-    background: var(--primary);
-    color: white;
-}
+/* Catalog styles live in shop.css to prevent conflicts between pages. */
 
 .profile-container {
     padding: 120px 2rem 60px;
@@ -183,31 +152,7 @@
     font-size: 0.9rem;
 }
 
-.news-container {
-    padding: 120px 2rem 60px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.news-article {
-    background: var(--card);
-    border-radius: 12px;
-    padding: 2rem;
-    margin-bottom: 2rem;
-}
-
-.news-article h2 {
-    margin-bottom: 1rem;
-    color: var(--primary);
-}
-
-.news-meta {
-    color: var(--text-secondary);
-    margin-bottom: 1rem;
-    display: flex;
-    gap: 1rem;
-    font-size: 0.9rem;
-}
+/* News list/detail styles live in news.css to prevent generic component conflicts. */
 
 .legal-container {
     padding: 120px 2rem 60px;
