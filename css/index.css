@@ -85,3 +85,76 @@
   .hero-actions { flex-direction: column; width: 100%; }
   .hero-actions .btn { width: 100%; }
 }
+/* ═══════════════════════════════════════════════════════════════
+   ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ ГЛАВНОЙ СТРАНИЦЫ
+   Правила вынесены из HTML, чтобы классы имели единое оформление.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Столбцы и заголовки первого экрана */
+.hero-text-column { min-width: 0; position: relative; z-index: 1; }
+.hero-headline-line { display: block; }
+.hero-headline-line > span { display: inline-block; }
+.btn-icon { width: 20px; height: 20px; object-fit: contain; display: block; flex: 0 0 20px; }
+
+/* Статистика Discord */
+.discord-stats-group { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; min-width: 0; }
+.discord-stat { min-width: 0; }
+.discord-stat-icon { width: 18px; height: 18px; display: block; object-fit: contain; flex: 0 0 18px; }
+.discord-join-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; transition: background var(--dur), transform var(--dur); }
+.discord-join-btn:hover { background: #4752C4; transform: translateY(-1px); }
+.discord-join-btn img { width: 24px; height: 24px; object-fit: contain; display: block; }
+
+/* Индекс карточки преимущества */
+.feature-card { position: relative; }
+.feature-card-index { position: absolute; top: 20px; right: 24px; display: inline-flex; align-items: center; justify-content: center; min-width: 30px; padding: 4px 8px; border: 1px solid var(--border-hi); border-radius: var(--r-full); color: var(--accent-400); background: rgba(119, 201, 242, 0.07); font-size: 0.72rem; line-height: 1.2; font-weight: 700; letter-spacing: 0.08em; }
+
+/* Кнопка-ссылка под карточками */
+.section-action { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 32px; }
+.btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 46px; padding: 11px 22px; border: 1px solid var(--border-hi); border-radius: var(--r-full); color: var(--text); background: rgba(255,255,255,0.025); text-decoration: none; font-size: 0.9rem; font-weight: 600; line-height: 1.2; transition: color var(--dur), background var(--dur), border-color var(--dur), transform var(--dur); }
+.btn-outline:hover { color: #fff; background: rgba(119, 201, 242, 0.12); border-color: var(--accent-500); transform: translateY(-2px); }
+.btn-outline i { color: var(--accent-400); }
+
+/* Превью новостей */
+.news-card { display: flex; flex-direction: column; min-width: 0; cursor: pointer; }
+.news-card-image { position: relative; height: 180px; min-height: 180px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: var(--bg-elevated); }
+.news-card-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform 350ms var(--ease); }
+.news-card:hover .news-card-image img { transform: scale(1.035); }
+/* Логотип в карточке не обрезается, даже если он задан как fallback. */
+.news-card-image img[src*="logo.png"] { object-fit: contain !important; padding: 22px; }
+.news-card-content { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 20px; }
+.news-card-content h3 { color: var(--text); font-size: 1.1rem; line-height: 1.35; margin: 0 0 10px; overflow-wrap: anywhere; }
+.news-card-content p { color: var(--text-muted); font-size: 0.85rem; line-height: 1.55; margin: 0; }
+
+/* Встроенные изображения товаров с HTML-разметки */
+.products-grid .product-card { min-width: 0; }
+.products-grid .product-card > div:first-child { flex: 0 0 180px; min-width: 0; overflow: hidden; }
+.products-grid .product-card > div:first-child img { display: block; width: auto; height: auto; max-width: 90%; max-height: 120px; object-fit: contain; }
+.products-grid .product-card > div:nth-child(2) { min-width: 0; }
+.products-grid .product-card h3,
+.products-grid .product-card p { overflow-wrap: anywhere; }
+
+/* CTA — не меняет структуру, выравнивает кнопки и иконки */
+.cta-actions .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+.cta-actions .btn img { display: block; width: 24px; height: 24px; object-fit: contain; flex: 0 0 24px; }
+
+@media (max-width: 1024px) {
+  .discord-panel-stats { gap: 14px; }
+  .discord-stats-group { gap: 10px 14px; }
+}
+
+@media (max-width: 640px) {
+  .hero-text-column { width: 100%; }
+  .hero-headline-line > span { max-width: 100%; }
+  .hero-metrics { gap: 18px; }
+  .discord-panel-header { gap: 10px; flex-wrap: wrap; }
+  .discord-panel-badge { margin-left: auto; }
+  .discord-panel-stats { align-items: stretch; flex-direction: column; }
+  .discord-stats-group { justify-content: center; }
+  .discord-join-btn { width: 100%; }
+  .feature-card-index { top: 16px; right: 16px; }
+  .section-action { margin-top: 24px; }
+  .btn-outline { width: 100%; }
+  .news-card-image { height: 180px; min-height: 180px; }
+  .cta-actions { flex-direction: column; }
+  .cta-actions .btn { width: 100%; }
+}
